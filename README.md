@@ -2,7 +2,7 @@
 
 **Introduction**
 --
-This report documents a structured threat hunt and incident investigation conducted on the compromised AZUKI-SL workstation leveraging Microst Azure (Log Analytics Workspace) and Kusto Query Language (KQL).
+This report documents a structured threat hunt and incident investigation conducted on the compromised AZUKI-SL workstation leveraging Microsoft Azure (Log Analytics Workspace) and Kusto Query Language (KQL).
 
 The objective was to identify the attack lifecycle, determine the scope of the compromise, and collect evidence to support remediation and future detection efforts.
 
